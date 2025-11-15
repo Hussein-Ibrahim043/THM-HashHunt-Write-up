@@ -273,7 +273,7 @@ hashcat -a 0 -m 7400 sha256crypt.hash /usr/share/wordlists/rockyou.txt -O
 ___
 
 > ## Congratulations, You’ve successfully cracked the challenge. Well played!
-> 🔗 Ready to begin? [Click here]() to start the challenge.
+> 🔗 Ready to begin? [Click here](https://tryhackme.com/room/HashHunt) to start the challenge.
 
 
 
